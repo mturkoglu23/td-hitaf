@@ -1,0 +1,13 @@
+{
+  "repeats": 10,
+  "outer_folds": 5,
+  "seed_start": 42,
+  "decision_threshold": 0.5,
+  "rf_full_trees": 300,
+  "extra_trees_full_trees": 300,
+  "rf_capacity_trees": 4300,
+  "expert_count": 43,
+  "trees_per_expert": 100,
+  "model_selection": "none; post-review sensitivity controls",
+  "runtime_minutes": 31.030608483155568
+}

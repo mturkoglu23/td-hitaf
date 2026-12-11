@@ -1,0 +1,17 @@
+{
+  "n_complete_random_partitions": 20,
+  "semantic_auc": 0.9821546596166557,
+  "random_auc_mean": 0.9682022471910114,
+  "random_auc_sd": 0.003490902946425227,
+  "random_auc_min": 0.9629874421678785,
+  "random_auc_max": 0.9758096497025777,
+  "empirical_auc_p_one_sided": 0.047619047619047616,
+  "semantic_accuracy": 0.9137931034482759,
+  "random_accuracy_mean": 0.8977011494252872,
+  "random_accuracy_sd": 0.00924818486940011,
+  "random_accuracy_min": 0.8793103448275862,
+  "random_accuracy_max": 0.9137931034482759,
+  "empirical_accuracy_p_one_sided": 0.09523809523809523,
+  "median_random_partition": "random_partition_020",
+  "best_random_partition": "random_partition_014"
+}

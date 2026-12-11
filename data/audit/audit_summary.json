@@ -1,0 +1,181 @@
+{
+  "provenance": {
+    "source_url": "https://archive.ics.uci.edu/dataset/732/darwin",
+    "download_url": "https://archive.ics.uci.edu/static/public/732/darwin.zip",
+    "dataset_doi": "10.24432/C55D0K",
+    "license": "CC BY 4.0",
+    "official_outer_zip_sha256": "5a728d6c2bfbf7bce8f52b0d4f188b4c35857d4653c47eff12d4a5ef3d9c1acf",
+    "data_csv_sha256": "5497e2daaa8a0c5a975d5f647c1181b8a26447acd296f02765f52aead8224d82",
+    "inner_csv_sha256": "5497e2daaa8a0c5a975d5f647c1181b8a26447acd296f02765f52aead8224d82",
+    "csv_copies_byte_identical": true
+  },
+  "shape": {
+    "participants": 174,
+    "columns_total": 452,
+    "predictor_features": 450,
+    "identifier_columns": 1,
+    "target_columns": 1,
+    "tasks": 25,
+    "features_per_task": 18
+  },
+  "schema": {
+    "task_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "feature_bases": [
+      "air_time",
+      "disp_index",
+      "gmrt_in_air",
+      "gmrt_on_paper",
+      "max_x_extension",
+      "max_y_extension",
+      "mean_acc_in_air",
+      "mean_acc_on_paper",
+      "mean_gmrt",
+      "mean_jerk_in_air",
+      "mean_jerk_on_paper",
+      "mean_speed_in_air",
+      "mean_speed_on_paper",
+      "num_of_pendown",
+      "paper_time",
+      "pressure_mean",
+      "pressure_var",
+      "total_time"
+    ],
+    "expected_task_ids_match": true,
+    "all_task_feature_sets_equal": true,
+    "column_names_unique": true,
+    "numeric_feature_dtypes": {
+      "float64": 300,
+      "int64": 150
+    }
+  },
+  "labels": {
+    "counts": {
+      "H": 85,
+      "P": 89
+    },
+    "labels_match_expected": true,
+    "minority_to_majority_ratio": 0.9550561797752809,
+    "majority_class_share": 0.5114942528735632,
+    "label_transitions_in_file_order": 1
+  },
+  "identifier": {
+    "sequential_id_1_to_id_174": true,
+    "patient_id_range": [
+      "id_1",
+      "id_89"
+    ],
+    "healthy_id_range": [
+      "id_90",
+      "id_174"
+    ],
+    "warning": "ID encodes row order and perfectly separates the two contiguous class blocks; exclude it from predictors."
+  },
+  "integrity": {
+    "missing_cells_total": 0,
+    "blank_string_cells_total": 0,
+    "numeric_coercion_failures": 0,
+    "non_finite_numeric_cells": 0,
+    "full_duplicate_rows_involved": 0,
+    "feature_duplicate_rows_involved": 0,
+    "duplicate_id_rows_involved": 0,
+    "unique_ids": 174,
+    "constant_feature_count": 0,
+    "all_zero_feature_count": 0,
+    "negative_numeric_cells": 0,
+    "duplicate_feature_columns": 0,
+    "zero_pattern_task_participant_pairs": 10
+  },
+  "deterministic_relations": {
+    "total_time_equals_air_plus_paper_by_task": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "13": true,
+      "14": true,
+      "15": true,
+      "16": true,
+      "17": true,
+      "18": true,
+      "19": true,
+      "20": true,
+      "21": true,
+      "22": true,
+      "23": true,
+      "24": true,
+      "25": true
+    },
+    "all_25_tasks_match_time_identity": true
+  },
+  "outliers_iqr_1_5": {
+    "flagged_cells": 4295,
+    "total_numeric_cells": 78300,
+    "flagged_cell_rate": 0.05485312899106003,
+    "participants_with_any_flag": 174,
+    "median_flags_per_participant": 21.0,
+    "max_flags_per_participant": 78,
+    "top_features": {
+      "max_y_extension5": 37,
+      "num_of_pendown8": 35,
+      "num_of_pendown22": 33,
+      "max_x_extension5": 32,
+      "mean_jerk_in_air13": 30,
+      "disp_index5": 29,
+      "air_time14": 28,
+      "mean_jerk_in_air18": 28,
+      "max_y_extension4": 28,
+      "mean_acc_in_air13": 27
+    },
+    "mean_flags_by_class": {
+      "H": 14.882352941176471,
+      "P": 34.04494382022472
+    }
+  },
+  "distribution": {
+    "features_with_abs_skew_gt_1": 328,
+    "features_with_abs_skew_gt_2": 201,
+    "features_containing_zero": 78,
+    "features_containing_negative": 0
+  },
+  "environment": {
+    "python": "3.12.7",
+    "executable": "C:\\ProgramData\\anaconda3\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4"
+  }
+}

@@ -1,0 +1,7 @@
+model_a,model_b,mean_auc_difference_a_minus_b,wilcoxon_statistic,p_value_raw,p_value_holm,significant_holm_0_05
+logistic_regression,random_forest,-0.04538664904163917,0.0,0.001953125,0.01171875,True
+logistic_regression,svm_rbf,-0.025009914077990757,0.0,0.001953125,0.01171875,True
+logistic_regression,xgboost,-0.02363516192994053,1.0,0.00390625,0.01171875,True
+random_forest,svm_rbf,0.02037673496364841,0.0,0.001953125,0.01171875,True
+random_forest,xgboost,0.021751487111698643,0.0,0.001953125,0.01171875,True
+svm_rbf,xgboost,0.001374752148050229,23.0,0.6953125,0.6953125,False

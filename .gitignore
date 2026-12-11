@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Raw and third-party datasets (download from the cited official sources)
+data/raw/
+data/external/
+
+# Generated manuscripts and temporary rendering artifacts
+output/
+tmp/
+*.docx
+*.pdf
+
+# Development smoke-test outputs
+results/_smoke*/
+results/*_smoke/
+_SMOKE*.md
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Project-local agent instructions and user-specific manuscript utilities
+AGENTS.md
+scripts/extract_reference_pdfs.py
+scripts/revise_manuscript_v3.py
+scripts/create_professional_diagrams.js
+scripts/build_manuscript_docx.py
+scripts/qa_manuscript_revision.py
+scripts/qa_manuscript_v3.py
+

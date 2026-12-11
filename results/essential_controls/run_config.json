@@ -1,0 +1,7 @@
+{
+  "bootstrap_and_permutation_iterations": 10000,
+  "seed": 20261116,
+  "participant_aggregation": "mean of 10 held-out probabilities per participant",
+  "decision_threshold": 0.5,
+  "multiplicity": "Holm adjustment across eight pre-specified paired comparisons"
+}

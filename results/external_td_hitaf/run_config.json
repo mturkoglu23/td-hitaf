@@ -1,0 +1,86 @@
+{
+  "model": "TD-HiTAF external architecture replication",
+  "repeats": 10,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seed_start": 42,
+  "expert_trees": 100,
+  "decision_threshold": 0.5,
+  "datasets": {
+    "preti_full": {
+      "n": 222,
+      "class_counts": [
+        210,
+        12
+      ],
+      "tasks": [
+        "signature",
+        "words",
+        "sentence"
+      ],
+      "descriptors": [
+        "smartpen_strokes",
+        "smartpen_execution_time",
+        "smartpen_total_length",
+        "smartpen_mean_pressure",
+        "smartpen_mean_velocity",
+        "tablet_execution_time",
+        "tablet_mean_pressure",
+        "tablet_ncg_rel",
+        "tablet_nca_rel",
+        "tablet_tilt"
+      ],
+      "features": 30
+    },
+    "preti_age82plus": {
+      "n": 26,
+      "class_counts": [
+        14,
+        12
+      ],
+      "tasks": [
+        "signature",
+        "words",
+        "sentence"
+      ],
+      "descriptors": [
+        "smartpen_strokes",
+        "smartpen_execution_time",
+        "smartpen_total_length",
+        "smartpen_mean_pressure",
+        "smartpen_mean_velocity",
+        "tablet_execution_time",
+        "tablet_mean_pressure",
+        "tablet_ncg_rel",
+        "tablet_nca_rel",
+        "tablet_tilt"
+      ],
+      "features": 30
+    },
+    "inputlog_complete": {
+      "n": 29,
+      "class_counts": [
+        15,
+        14
+      ],
+      "tasks": [
+        "K",
+        "W"
+      ],
+      "descriptors": [
+        "time_on_task_s",
+        "number_of_char_per_minute",
+        "number_of_pauses_PT30",
+        "number_of_pauses_per_minute_PT30",
+        "proportion_of_pause_time_PT2000",
+        "number_of_P_bursts_PB2000",
+        "number_of_P_bursts_per_minute_PB2000",
+        "duration_of_P_bursts_s_PB2000",
+        "pause_time_within_words_mean_s_PT30",
+        "median_char_char"
+      ],
+      "features": 20
+    }
+  },
+  "runtime_minutes": 38.56179492473602
+}

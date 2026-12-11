@@ -1,0 +1,16 @@
+{
+  "variants": [
+    "ca_hitaf_full",
+    "no_descriptor",
+    "no_task",
+    "no_global",
+    "descriptor_only"
+  ],
+  "repeats": 10,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seed_start": 42,
+  "expert_trees": 100,
+  "decision_threshold": 0.5,
+  "runtime_minutes": 56.29703531265259
+}

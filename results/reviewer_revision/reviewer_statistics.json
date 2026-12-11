@@ -1,0 +1,31 @@
+{
+  "decomposition": {
+    "random_forest_participant_auc": 0.9475214805023133,
+    "random_partition_mean_auc": 0.9682022471910112,
+    "random_partition_sd_auc": 0.0034909029464252244,
+    "semantic_td_hitaf_participant_auc": 0.9821546596166556,
+    "rf_to_random_gain": 0.020680766688697894,
+    "random_to_semantic_gain": 0.013952412425644378,
+    "rf_to_semantic_total_gain": 0.03463317911434227,
+    "generic_fraction_of_total": 0.5971374045801526,
+    "semantic_fraction_of_total": 0.40286259541984737,
+    "semantic_vs_random_z": 3.996791844337011,
+    "semantic_percentile_among_random_controls": 100.0,
+    "empirical_p_one_sided": 0.047619047619047616,
+    "n_random_partitions": 20,
+    "interpretation": "Descriptive decomposition only; RF uses fold-wise ANOVA selection whereas random grouped ensembles use all 450 predictors."
+  },
+  "nadeau_bengio_random_forest_comparison": {
+    "n_fold_differences": 50,
+    "repeats": 10,
+    "folds": 5,
+    "mean_auc_difference": 0.034331026528258334,
+    "corrected_standard_error": 0.012361140986278656,
+    "corrected_ci95_low": 0.009490383699569442,
+    "corrected_ci95_high": 0.059171669356947225,
+    "t": 2.777334759498909,
+    "df": 49,
+    "p_two_sided": 0.007744377060142925,
+    "correction_factor": 0.27
+  }
+}

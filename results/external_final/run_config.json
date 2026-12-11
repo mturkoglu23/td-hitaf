@@ -1,0 +1,30 @@
+{
+  "protocol": "final external baseline/confounding/ablation package",
+  "repeats": 10,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seed_start": 42,
+  "expert_trees": 100,
+  "decision_threshold": 0.5,
+  "paired_resamples": 10000,
+  "models": [
+    "logistic_regression",
+    "svm_rbf",
+    "random_forest",
+    "xgboost",
+    "age_only_logistic",
+    "td_hitaf",
+    "task_only",
+    "descriptor_only"
+  ],
+  "environment": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.5.1",
+    "xgboost": "3.2.0"
+  },
+  "runtime_minutes": 83.59839646021526
+}

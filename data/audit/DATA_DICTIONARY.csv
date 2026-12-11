@@ -1,0 +1,451 @@
+﻿task_id,task_name,feature_base,column_name,pandas_dtype,description_tr,definition_status
+1,task_01,air_time,air_time1,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,disp_index,disp_index1,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,gmrt_in_air,gmrt_in_air1,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,gmrt_on_paper,gmrt_on_paper1,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,max_x_extension,max_x_extension1,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,max_y_extension,max_y_extension1,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,mean_acc_in_air,mean_acc_in_air1,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,mean_acc_on_paper,mean_acc_on_paper1,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,mean_gmrt,mean_gmrt1,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,mean_jerk_in_air,mean_jerk_in_air1,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,mean_jerk_on_paper,mean_jerk_on_paper1,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,mean_speed_in_air,mean_speed_in_air1,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,mean_speed_on_paper,mean_speed_on_paper1,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,num_of_pendown,num_of_pendown1,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,paper_time,paper_time1,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,pressure_mean,pressure_mean1,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,pressure_var,pressure_var1,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+1,task_01,total_time,total_time1,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,air_time,air_time2,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,disp_index,disp_index2,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,gmrt_in_air,gmrt_in_air2,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,gmrt_on_paper,gmrt_on_paper2,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,max_x_extension,max_x_extension2,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,max_y_extension,max_y_extension2,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,mean_acc_in_air,mean_acc_in_air2,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,mean_acc_on_paper,mean_acc_on_paper2,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,mean_gmrt,mean_gmrt2,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,mean_jerk_in_air,mean_jerk_in_air2,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,mean_jerk_on_paper,mean_jerk_on_paper2,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,mean_speed_in_air,mean_speed_in_air2,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,mean_speed_on_paper,mean_speed_on_paper2,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,num_of_pendown,num_of_pendown2,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,paper_time,paper_time2,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,pressure_mean,pressure_mean2,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,pressure_var,pressure_var2,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+2,task_02,total_time,total_time2,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,air_time,air_time3,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,disp_index,disp_index3,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,gmrt_in_air,gmrt_in_air3,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,gmrt_on_paper,gmrt_on_paper3,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,max_x_extension,max_x_extension3,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,max_y_extension,max_y_extension3,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,mean_acc_in_air,mean_acc_in_air3,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,mean_acc_on_paper,mean_acc_on_paper3,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,mean_gmrt,mean_gmrt3,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,mean_jerk_in_air,mean_jerk_in_air3,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,mean_jerk_on_paper,mean_jerk_on_paper3,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,mean_speed_in_air,mean_speed_in_air3,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,mean_speed_on_paper,mean_speed_on_paper3,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,num_of_pendown,num_of_pendown3,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,paper_time,paper_time3,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,pressure_mean,pressure_mean3,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,pressure_var,pressure_var3,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+3,task_03,total_time,total_time3,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,air_time,air_time4,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,disp_index,disp_index4,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,gmrt_in_air,gmrt_in_air4,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,gmrt_on_paper,gmrt_on_paper4,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,max_x_extension,max_x_extension4,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,max_y_extension,max_y_extension4,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,mean_acc_in_air,mean_acc_in_air4,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,mean_acc_on_paper,mean_acc_on_paper4,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,mean_gmrt,mean_gmrt4,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,mean_jerk_in_air,mean_jerk_in_air4,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,mean_jerk_on_paper,mean_jerk_on_paper4,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,mean_speed_in_air,mean_speed_in_air4,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,mean_speed_on_paper,mean_speed_on_paper4,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,num_of_pendown,num_of_pendown4,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,paper_time,paper_time4,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,pressure_mean,pressure_mean4,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,pressure_var,pressure_var4,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+4,task_04,total_time,total_time4,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,air_time,air_time5,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,disp_index,disp_index5,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,gmrt_in_air,gmrt_in_air5,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,gmrt_on_paper,gmrt_on_paper5,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,max_x_extension,max_x_extension5,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,max_y_extension,max_y_extension5,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,mean_acc_in_air,mean_acc_in_air5,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,mean_acc_on_paper,mean_acc_on_paper5,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,mean_gmrt,mean_gmrt5,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,mean_jerk_in_air,mean_jerk_in_air5,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,mean_jerk_on_paper,mean_jerk_on_paper5,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,mean_speed_in_air,mean_speed_in_air5,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,mean_speed_on_paper,mean_speed_on_paper5,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,num_of_pendown,num_of_pendown5,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,paper_time,paper_time5,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,pressure_mean,pressure_mean5,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,pressure_var,pressure_var5,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+5,task_05,total_time,total_time5,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,air_time,air_time6,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,disp_index,disp_index6,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,gmrt_in_air,gmrt_in_air6,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,gmrt_on_paper,gmrt_on_paper6,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,max_x_extension,max_x_extension6,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,max_y_extension,max_y_extension6,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,mean_acc_in_air,mean_acc_in_air6,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,mean_acc_on_paper,mean_acc_on_paper6,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,mean_gmrt,mean_gmrt6,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,mean_jerk_in_air,mean_jerk_in_air6,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,mean_jerk_on_paper,mean_jerk_on_paper6,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,mean_speed_in_air,mean_speed_in_air6,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,mean_speed_on_paper,mean_speed_on_paper6,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,num_of_pendown,num_of_pendown6,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,paper_time,paper_time6,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,pressure_mean,pressure_mean6,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,pressure_var,pressure_var6,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+6,task_06,total_time,total_time6,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,air_time,air_time7,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,disp_index,disp_index7,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,gmrt_in_air,gmrt_in_air7,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,gmrt_on_paper,gmrt_on_paper7,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,max_x_extension,max_x_extension7,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,max_y_extension,max_y_extension7,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,mean_acc_in_air,mean_acc_in_air7,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,mean_acc_on_paper,mean_acc_on_paper7,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,mean_gmrt,mean_gmrt7,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,mean_jerk_in_air,mean_jerk_in_air7,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,mean_jerk_on_paper,mean_jerk_on_paper7,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,mean_speed_in_air,mean_speed_in_air7,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,mean_speed_on_paper,mean_speed_on_paper7,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,num_of_pendown,num_of_pendown7,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,paper_time,paper_time7,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,pressure_mean,pressure_mean7,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,pressure_var,pressure_var7,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+7,task_07,total_time,total_time7,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,air_time,air_time8,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,disp_index,disp_index8,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,gmrt_in_air,gmrt_in_air8,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,gmrt_on_paper,gmrt_on_paper8,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,max_x_extension,max_x_extension8,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,max_y_extension,max_y_extension8,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,mean_acc_in_air,mean_acc_in_air8,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,mean_acc_on_paper,mean_acc_on_paper8,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,mean_gmrt,mean_gmrt8,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,mean_jerk_in_air,mean_jerk_in_air8,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,mean_jerk_on_paper,mean_jerk_on_paper8,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,mean_speed_in_air,mean_speed_in_air8,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,mean_speed_on_paper,mean_speed_on_paper8,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,num_of_pendown,num_of_pendown8,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,paper_time,paper_time8,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,pressure_mean,pressure_mean8,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,pressure_var,pressure_var8,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+8,task_08,total_time,total_time8,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,air_time,air_time9,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,disp_index,disp_index9,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,gmrt_in_air,gmrt_in_air9,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,gmrt_on_paper,gmrt_on_paper9,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,max_x_extension,max_x_extension9,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,max_y_extension,max_y_extension9,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,mean_acc_in_air,mean_acc_in_air9,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,mean_acc_on_paper,mean_acc_on_paper9,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,mean_gmrt,mean_gmrt9,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,mean_jerk_in_air,mean_jerk_in_air9,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,mean_jerk_on_paper,mean_jerk_on_paper9,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,mean_speed_in_air,mean_speed_in_air9,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,mean_speed_on_paper,mean_speed_on_paper9,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,num_of_pendown,num_of_pendown9,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,paper_time,paper_time9,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,pressure_mean,pressure_mean9,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,pressure_var,pressure_var9,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+9,task_09,total_time,total_time9,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,air_time,air_time10,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,disp_index,disp_index10,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,gmrt_in_air,gmrt_in_air10,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,gmrt_on_paper,gmrt_on_paper10,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,max_x_extension,max_x_extension10,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,max_y_extension,max_y_extension10,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,mean_acc_in_air,mean_acc_in_air10,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,mean_acc_on_paper,mean_acc_on_paper10,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,mean_gmrt,mean_gmrt10,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,mean_jerk_in_air,mean_jerk_in_air10,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,mean_jerk_on_paper,mean_jerk_on_paper10,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,mean_speed_in_air,mean_speed_in_air10,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,mean_speed_on_paper,mean_speed_on_paper10,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,num_of_pendown,num_of_pendown10,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,paper_time,paper_time10,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,pressure_mean,pressure_mean10,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,pressure_var,pressure_var10,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+10,task_10,total_time,total_time10,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,air_time,air_time11,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,disp_index,disp_index11,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,gmrt_in_air,gmrt_in_air11,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,gmrt_on_paper,gmrt_on_paper11,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,max_x_extension,max_x_extension11,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,max_y_extension,max_y_extension11,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,mean_acc_in_air,mean_acc_in_air11,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,mean_acc_on_paper,mean_acc_on_paper11,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,mean_gmrt,mean_gmrt11,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,mean_jerk_in_air,mean_jerk_in_air11,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,mean_jerk_on_paper,mean_jerk_on_paper11,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,mean_speed_in_air,mean_speed_in_air11,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,mean_speed_on_paper,mean_speed_on_paper11,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,num_of_pendown,num_of_pendown11,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,paper_time,paper_time11,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,pressure_mean,pressure_mean11,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,pressure_var,pressure_var11,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+11,task_11,total_time,total_time11,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,air_time,air_time12,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,disp_index,disp_index12,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,gmrt_in_air,gmrt_in_air12,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,gmrt_on_paper,gmrt_on_paper12,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,max_x_extension,max_x_extension12,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,max_y_extension,max_y_extension12,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,mean_acc_in_air,mean_acc_in_air12,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,mean_acc_on_paper,mean_acc_on_paper12,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,mean_gmrt,mean_gmrt12,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,mean_jerk_in_air,mean_jerk_in_air12,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,mean_jerk_on_paper,mean_jerk_on_paper12,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,mean_speed_in_air,mean_speed_in_air12,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,mean_speed_on_paper,mean_speed_on_paper12,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,num_of_pendown,num_of_pendown12,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,paper_time,paper_time12,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,pressure_mean,pressure_mean12,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,pressure_var,pressure_var12,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+12,task_12,total_time,total_time12,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,air_time,air_time13,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,disp_index,disp_index13,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,gmrt_in_air,gmrt_in_air13,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,gmrt_on_paper,gmrt_on_paper13,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,max_x_extension,max_x_extension13,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,max_y_extension,max_y_extension13,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,mean_acc_in_air,mean_acc_in_air13,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,mean_acc_on_paper,mean_acc_on_paper13,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,mean_gmrt,mean_gmrt13,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,mean_jerk_in_air,mean_jerk_in_air13,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,mean_jerk_on_paper,mean_jerk_on_paper13,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,mean_speed_in_air,mean_speed_in_air13,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,mean_speed_on_paper,mean_speed_on_paper13,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,num_of_pendown,num_of_pendown13,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,paper_time,paper_time13,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,pressure_mean,pressure_mean13,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,pressure_var,pressure_var13,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+13,task_13,total_time,total_time13,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,air_time,air_time14,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,disp_index,disp_index14,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,gmrt_in_air,gmrt_in_air14,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,gmrt_on_paper,gmrt_on_paper14,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,max_x_extension,max_x_extension14,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,max_y_extension,max_y_extension14,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,mean_acc_in_air,mean_acc_in_air14,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,mean_acc_on_paper,mean_acc_on_paper14,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,mean_gmrt,mean_gmrt14,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,mean_jerk_in_air,mean_jerk_in_air14,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,mean_jerk_on_paper,mean_jerk_on_paper14,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,mean_speed_in_air,mean_speed_in_air14,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,mean_speed_on_paper,mean_speed_on_paper14,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,num_of_pendown,num_of_pendown14,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,paper_time,paper_time14,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,pressure_mean,pressure_mean14,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,pressure_var,pressure_var14,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+14,task_14,total_time,total_time14,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,air_time,air_time15,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,disp_index,disp_index15,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,gmrt_in_air,gmrt_in_air15,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,gmrt_on_paper,gmrt_on_paper15,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,max_x_extension,max_x_extension15,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,max_y_extension,max_y_extension15,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,mean_acc_in_air,mean_acc_in_air15,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,mean_acc_on_paper,mean_acc_on_paper15,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,mean_gmrt,mean_gmrt15,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,mean_jerk_in_air,mean_jerk_in_air15,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,mean_jerk_on_paper,mean_jerk_on_paper15,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,mean_speed_in_air,mean_speed_in_air15,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,mean_speed_on_paper,mean_speed_on_paper15,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,num_of_pendown,num_of_pendown15,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,paper_time,paper_time15,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,pressure_mean,pressure_mean15,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,pressure_var,pressure_var15,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+15,task_15,total_time,total_time15,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,air_time,air_time16,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,disp_index,disp_index16,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,gmrt_in_air,gmrt_in_air16,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,gmrt_on_paper,gmrt_on_paper16,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,max_x_extension,max_x_extension16,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,max_y_extension,max_y_extension16,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,mean_acc_in_air,mean_acc_in_air16,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,mean_acc_on_paper,mean_acc_on_paper16,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,mean_gmrt,mean_gmrt16,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,mean_jerk_in_air,mean_jerk_in_air16,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,mean_jerk_on_paper,mean_jerk_on_paper16,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,mean_speed_in_air,mean_speed_in_air16,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,mean_speed_on_paper,mean_speed_on_paper16,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,num_of_pendown,num_of_pendown16,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,paper_time,paper_time16,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,pressure_mean,pressure_mean16,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,pressure_var,pressure_var16,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+16,task_16,total_time,total_time16,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,air_time,air_time17,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,disp_index,disp_index17,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,gmrt_in_air,gmrt_in_air17,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,gmrt_on_paper,gmrt_on_paper17,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,max_x_extension,max_x_extension17,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,max_y_extension,max_y_extension17,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,mean_acc_in_air,mean_acc_in_air17,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,mean_acc_on_paper,mean_acc_on_paper17,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,mean_gmrt,mean_gmrt17,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,mean_jerk_in_air,mean_jerk_in_air17,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,mean_jerk_on_paper,mean_jerk_on_paper17,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,mean_speed_in_air,mean_speed_in_air17,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,mean_speed_on_paper,mean_speed_on_paper17,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,num_of_pendown,num_of_pendown17,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,paper_time,paper_time17,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,pressure_mean,pressure_mean17,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,pressure_var,pressure_var17,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+17,task_17,total_time,total_time17,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,air_time,air_time18,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,disp_index,disp_index18,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,gmrt_in_air,gmrt_in_air18,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,gmrt_on_paper,gmrt_on_paper18,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,max_x_extension,max_x_extension18,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,max_y_extension,max_y_extension18,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,mean_acc_in_air,mean_acc_in_air18,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,mean_acc_on_paper,mean_acc_on_paper18,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,mean_gmrt,mean_gmrt18,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,mean_jerk_in_air,mean_jerk_in_air18,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,mean_jerk_on_paper,mean_jerk_on_paper18,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,mean_speed_in_air,mean_speed_in_air18,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,mean_speed_on_paper,mean_speed_on_paper18,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,num_of_pendown,num_of_pendown18,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,paper_time,paper_time18,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,pressure_mean,pressure_mean18,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,pressure_var,pressure_var18,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+18,task_18,total_time,total_time18,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,air_time,air_time19,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,disp_index,disp_index19,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,gmrt_in_air,gmrt_in_air19,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,gmrt_on_paper,gmrt_on_paper19,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,max_x_extension,max_x_extension19,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,max_y_extension,max_y_extension19,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,mean_acc_in_air,mean_acc_in_air19,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,mean_acc_on_paper,mean_acc_on_paper19,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,mean_gmrt,mean_gmrt19,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,mean_jerk_in_air,mean_jerk_in_air19,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,mean_jerk_on_paper,mean_jerk_on_paper19,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,mean_speed_in_air,mean_speed_in_air19,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,mean_speed_on_paper,mean_speed_on_paper19,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,num_of_pendown,num_of_pendown19,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,paper_time,paper_time19,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,pressure_mean,pressure_mean19,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,pressure_var,pressure_var19,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+19,task_19,total_time,total_time19,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,air_time,air_time20,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,disp_index,disp_index20,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,gmrt_in_air,gmrt_in_air20,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,gmrt_on_paper,gmrt_on_paper20,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,max_x_extension,max_x_extension20,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,max_y_extension,max_y_extension20,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,mean_acc_in_air,mean_acc_in_air20,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,mean_acc_on_paper,mean_acc_on_paper20,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,mean_gmrt,mean_gmrt20,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,mean_jerk_in_air,mean_jerk_in_air20,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,mean_jerk_on_paper,mean_jerk_on_paper20,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,mean_speed_in_air,mean_speed_in_air20,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,mean_speed_on_paper,mean_speed_on_paper20,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,num_of_pendown,num_of_pendown20,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,paper_time,paper_time20,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,pressure_mean,pressure_mean20,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,pressure_var,pressure_var20,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+20,task_20,total_time,total_time20,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,air_time,air_time21,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,disp_index,disp_index21,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,gmrt_in_air,gmrt_in_air21,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,gmrt_on_paper,gmrt_on_paper21,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,max_x_extension,max_x_extension21,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,max_y_extension,max_y_extension21,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,mean_acc_in_air,mean_acc_in_air21,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,mean_acc_on_paper,mean_acc_on_paper21,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,mean_gmrt,mean_gmrt21,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,mean_jerk_in_air,mean_jerk_in_air21,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,mean_jerk_on_paper,mean_jerk_on_paper21,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,mean_speed_in_air,mean_speed_in_air21,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,mean_speed_on_paper,mean_speed_on_paper21,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,num_of_pendown,num_of_pendown21,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,paper_time,paper_time21,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,pressure_mean,pressure_mean21,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,pressure_var,pressure_var21,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+21,task_21,total_time,total_time21,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,air_time,air_time22,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,disp_index,disp_index22,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,gmrt_in_air,gmrt_in_air22,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,gmrt_on_paper,gmrt_on_paper22,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,max_x_extension,max_x_extension22,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,max_y_extension,max_y_extension22,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,mean_acc_in_air,mean_acc_in_air22,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,mean_acc_on_paper,mean_acc_on_paper22,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,mean_gmrt,mean_gmrt22,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,mean_jerk_in_air,mean_jerk_in_air22,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,mean_jerk_on_paper,mean_jerk_on_paper22,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,mean_speed_in_air,mean_speed_in_air22,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,mean_speed_on_paper,mean_speed_on_paper22,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,num_of_pendown,num_of_pendown22,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,paper_time,paper_time22,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,pressure_mean,pressure_mean22,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,pressure_var,pressure_var22,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+22,task_22,total_time,total_time22,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,air_time,air_time23,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,disp_index,disp_index23,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,gmrt_in_air,gmrt_in_air23,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,gmrt_on_paper,gmrt_on_paper23,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,max_x_extension,max_x_extension23,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,max_y_extension,max_y_extension23,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,mean_acc_in_air,mean_acc_in_air23,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,mean_acc_on_paper,mean_acc_on_paper23,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,mean_gmrt,mean_gmrt23,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,mean_jerk_in_air,mean_jerk_in_air23,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,mean_jerk_on_paper,mean_jerk_on_paper23,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,mean_speed_in_air,mean_speed_in_air23,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,mean_speed_on_paper,mean_speed_on_paper23,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,num_of_pendown,num_of_pendown23,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,paper_time,paper_time23,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,pressure_mean,pressure_mean23,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,pressure_var,pressure_var23,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+23,task_23,total_time,total_time23,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,air_time,air_time24,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,disp_index,disp_index24,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,gmrt_in_air,gmrt_in_air24,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,gmrt_on_paper,gmrt_on_paper24,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,max_x_extension,max_x_extension24,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,max_y_extension,max_y_extension24,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,mean_acc_in_air,mean_acc_in_air24,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,mean_acc_on_paper,mean_acc_on_paper24,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,mean_gmrt,mean_gmrt24,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,mean_jerk_in_air,mean_jerk_in_air24,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,mean_jerk_on_paper,mean_jerk_on_paper24,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,mean_speed_in_air,mean_speed_in_air24,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,mean_speed_on_paper,mean_speed_on_paper24,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,num_of_pendown,num_of_pendown24,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,paper_time,paper_time24,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,pressure_mean,pressure_mean24,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,pressure_var,pressure_var24,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+24,task_24,total_time,total_time24,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,air_time,air_time25,int64,Kalemin yüzeyle temas etmediği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,disp_index,disp_index25,float64,Yer değiştirme indeksi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,gmrt_in_air,gmrt_in_air25,float64,Havadaki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,gmrt_on_paper,gmrt_on_paper25,float64,Kâğıt üzerindeki hareket için GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,max_x_extension,max_x_extension25,int64,X eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,max_y_extension,max_y_extension25,int64,Y eksenindeki en büyük uzanım,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,mean_acc_in_air,mean_acc_in_air25,float64,Havadaki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,mean_acc_on_paper,mean_acc_on_paper25,float64,Kâğıt üzerindeki ortalama ivme,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,mean_gmrt,mean_gmrt25,float64,Ortalama GMRT ölçütü,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,mean_jerk_in_air,mean_jerk_in_air25,float64,Havadaki ortalama jerk (ivme değişim hızı),Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,mean_jerk_on_paper,mean_jerk_on_paper25,float64,Kâğıt üzerindeki ortalama jerk,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,mean_speed_in_air,mean_speed_in_air25,float64,Havadaki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,mean_speed_on_paper,mean_speed_on_paper25,float64,Kâğıt üzerindeki ortalama hız,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,num_of_pendown,num_of_pendown25,int64,Kalem indirme sayısı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,paper_time,paper_time25,int64,Kalemin yüzeyle temas ettiği toplam süre,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,pressure_mean,pressure_mean25,float64,Ortalama kalem basıncı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,pressure_var,pressure_var25,float64,Kalem basıncı varyansı,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok
+25,task_25,total_time,total_time25,int64,Toplam görev süresi,Sütun adından yorumlandı; resmî pakette formül/birim tanımı yok

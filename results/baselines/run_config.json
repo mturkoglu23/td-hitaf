@@ -1,0 +1,49 @@
+{
+  "config": {
+    "data_path": "data/raw/darwin_original/DARWIN/DARWIN.csv",
+    "output_dir": "results/baselines",
+    "repeats": 10,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "seed_start": 42,
+    "models": [
+      "logistic_regression",
+      "svm_rbf",
+      "random_forest",
+      "xgboost"
+    ],
+    "selection_metric": "roc_auc",
+    "decision_threshold": 0.5
+  },
+  "dataset": {
+    "resolved_path": "C:\\Users\\Muammer\\Desktop\\sema hoca\\Alzheimer Handwriting Research\\data\\raw\\darwin_original\\DARWIN\\DARWIN.csv",
+    "sha256": "5497e2daaa8a0c5a975d5f647c1181b8a26447acd296f02765f52aead8224d82",
+    "n_participants": 174,
+    "n_predictors": 450,
+    "class_counts": {
+      "H_0": 85,
+      "P_1": 89
+    }
+  },
+  "environment": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 85 Stepping 4, GenuineIntel",
+    "logical_cpu_count": 40,
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.5.1",
+    "xgboost": "3.2.0"
+  },
+  "timing": {
+    "started_utc": "2026-11-11T16:33:12.080347+00:00",
+    "finished_utc": "2026-11-11T16:35:32.560036+00:00",
+    "elapsed_seconds": 140.48020200000065
+  },
+  "notes": [
+    "ID was excluded from predictors.",
+    "All learned preprocessing and hyperparameter selection were fitted inside outer training data.",
+    "The reported t-intervals summarize ten repetition-level means and are not external-cohort population confidence intervals."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "model": "td_hitaf",
+  "repeats": 10,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seed_start": 42,
+  "expert_trees": 100,
+  "threshold_candidates": [
+    0.25,
+    0.75,
+    0.01
+  ],
+  "threshold_metric": "balanced_accuracy",
+  "runtime_minutes": 58.13615689277649
+}

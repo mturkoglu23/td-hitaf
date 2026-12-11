@@ -1,0 +1,23 @@
+{
+  "paper_seed42": {
+    "protocol": "paper_like",
+    "seed": 42,
+    "accuracy": 0.7714285714285715,
+    "balanced_accuracy": 0.7712418300653594,
+    "roc_auc": 0.8986928104575164,
+    "macro_f1": 0.7712418300653594,
+    "sensitivity": 0.7777777777777778,
+    "specificity": 0.7647058823529411,
+    "errors": 8,
+    "n": 35
+  },
+  "paper_mean_accuracy": 0.8674285714285713,
+  "paper_max_accuracy": 0.9714285714285714,
+  "paper_best_seeds": [
+    11,
+    86
+  ],
+  "corrected_fold_mean_accuracy": 0.8827394957983192,
+  "corrected_fold_mean_auc": 0.9640753556324491,
+  "runtime_minutes": 10.638639310995737
+}

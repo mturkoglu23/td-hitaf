@@ -1,0 +1,8 @@
+{
+  "family": "six participant-level post-review baseline/capacity contrasts",
+  "reference": "TD-HiTAF",
+  "bootstrap_and_permutation_iterations": 10000,
+  "seed_start": 20261210,
+  "multiplicity": "Holm adjustment across all six contrasts",
+  "note": "Controls were added after external critique and are labelled post-review sensitivity analyses."
+}

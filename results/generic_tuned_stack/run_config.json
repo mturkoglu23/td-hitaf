@@ -1,0 +1,12 @@
+{
+  "data": "data/raw/darwin_original/DARWIN/DARWIN.csv",
+  "output_dir": "results/generic_tuned_stack",
+  "repeats": 10,
+  "outer_folds": 5,
+  "meta_folds": 3,
+  "tuning_folds": 3,
+  "seed_start": 42,
+  "jobs": 18,
+  "runtime_minutes": 7.1686129132906595,
+  "decision_threshold": 0.5
+}

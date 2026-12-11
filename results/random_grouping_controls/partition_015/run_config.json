@@ -1,0 +1,16 @@
+{
+  "data": "data/raw/darwin_original/DARWIN/DARWIN.csv",
+  "output_root": "results/random_grouping_controls",
+  "partition_id": 15,
+  "repeats": 10,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seed_start": 42,
+  "partition_seed_start": 10000,
+  "expert_trees": 100,
+  "jobs": 8,
+  "partition_seed": 10014,
+  "runtime_minutes": 38.99296855529149,
+  "grouping": "two independent complete random partitions: 25x18 and 18x25",
+  "decision_threshold": 0.5
+}
